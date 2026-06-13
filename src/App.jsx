@@ -1,3 +1,4 @@
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import About from "./components/About";
 import Contact from "./components/Contact";
 import Experience from "./components/Experience";
@@ -16,6 +17,7 @@ function App() {
       <Experience />
       <Contact />
       <SocialLinks />
+      <SpeedInsights />
     </div>
   );
 }
